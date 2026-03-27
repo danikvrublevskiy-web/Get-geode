@@ -1,0 +1,98 @@
+// Array of hack functions
+const hacks = [
+  function godMode() {
+    console.log("God Mode enabled");
+    // Implement invincibility logic here
+  },
+  function speedHack() {
+    console.log("Speed Hack activated");
+    // Increase player speed
+  },
+  function flyMode() {
+    console.log("Fly Mode activated");
+    // Enable flying
+  },
+  function removeObstacles() {
+    console.log("Obstacles removed");
+    // Remove obstacles from the game
+  },
+  function autoJump() {
+    console.log("Auto Jump enabled");
+    // Make character auto-jump
+  },
+  function unlockAllLevels() {
+    console.log("All levels unlocked");
+    // Unlock all game levels
+  },
+  function unlimitedCoins() {
+    console.log("Unlimited Coins");
+    // Give infinite coins
+  },
+  function noCooldown() {
+    console.log("No Cooldown");
+    // Remove ability cooldowns
+  },
+  function teleport() {
+    console.log("Teleportation activated");
+    // Teleport the character
+  },
+  function showFPS() {
+    console.log("Display FPS");
+    // Show current FPS
+  },
+  function changeColors() {
+    console.log("Colors changed");
+    // Change game colors
+  },
+  function spawnObjects() {
+    console.log("Spawn objects");
+    // Spawn objects / obstacles
+  },
+  function slowMotion() {
+    console.log("Slow Motion");
+    // Slow down game
+  },
+  function fastForward() {
+    console.log("Fast Forward");
+    // Speed up game
+  },
+  function toggleInvisibility() {
+    console.log("Invisibility Toggled");
+    // Make character invisible
+  },
+  function unlimitedJumps() {
+    console.log("Unlimited Jumps");
+    // Remove jump limit
+  },
+  function instantFinish() {
+    console.log("Instant Finish");
+    // Win current level instantly
+  },
+  function disableGravity() {
+    console.log("Gravity Disabled");
+    // Remove gravity effect
+  },
+  function unlockSkins() {
+    console.log("Unlock Skins");
+    // Unlock all character skins
+  },
+  function resetProgress() {
+    console.log("Progress Reset");
+    // Reset game progress
+  }
+];
+
+// Function to run a specific hack by number
+function runHack(hackNumber) {
+  if (hackNumber >= 1 && hackNumber <= hacks.length) {
+    hacks[hackNumber - 1]();
+  } else {
+    console.log("Hack number out of range");
+  }
+}
+
+// Example: Enable God Mode
+runHack(1);
+
+// You can run specific hacks via console:
+// runHack(3) for Fly Mode
